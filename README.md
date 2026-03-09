@@ -1,10 +1,3 @@
-1. GitHub Repository Description
-
-
-AI-powered lunar image super-resolution using DCGAN with Streamlit interface for enhancing low-resolution lunar surface images and evaluating results using PSNR and SSIM metrics.
-
-2. README.md
-
 
 # 🌙 Lunar Image Super-Resolution using DCGAN
 
