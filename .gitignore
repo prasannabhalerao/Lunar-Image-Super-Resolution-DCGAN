@@ -1,0 +1,22 @@
+# ── Virtual Environment ──
+venv/
+.venv/
+env/
+
+# ── Python cache ──
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── VGG model cache (auto-downloaded, no need to push) ──
+model_cache/
+
+# ── Training outputs (generated images) ──
+results/
+
+# ── Dataset (too large for GitHub) ──
+Dataset/
+
+# ── Misc ──
+.DS_Store
+Thumbs.db
